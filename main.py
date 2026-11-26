@@ -1,6 +1,6 @@
 import os
 
-LINE = "Scopecreeper"
+LINE = "QuickQuestioner"
 MAX_CHARS = 30
 
 if len(LINE) > MAX_CHARS:
